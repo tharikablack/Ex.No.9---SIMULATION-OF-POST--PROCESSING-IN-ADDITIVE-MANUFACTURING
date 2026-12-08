@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 103433" src="https://github.com/user-attachments/assets/b1f50f03-9b1e-492e-8413-8603d2325b3c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 103501" src="https://github.com/user-attachments/assets/d9ced0c1-18cf-4f4d-845e-646e8afb6df5" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 103519" src="https://github.com/user-attachments/assets/f716361d-3883-40af-87fd-4080b8750d69" />
 
-### Name:
-### Register Number:
+### Name:Tharika P
+### Register Number:26018776
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
